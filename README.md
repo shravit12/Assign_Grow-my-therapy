@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Homepage Clone & Redesign – Lilac Template
 
-## Getting Started
+This project is a **homepage clone and redesign** based on the Lilac Squarespace template.
 
-First, run the development server:
+## 🔗 Live Demo
+👉 [Live Website](assign-grow-my-therapy.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📂 GitHub Repository
+👉 [GitHub Repo](https://github.com/shravit12/Assign_Grow-my-therapy)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📌 Project Overview
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project was created as part of an assignment to:
 
-## Learn More
+- Clone an existing homepage layout
+- Recreate it using **Next.js + Tailwind CSS**
+- Redesign it with a new theme while preserving layout structure
 
-To learn more about Next.js, take a look at the following resources:
+The goal was to demonstrate:
+- Layout replication skills
+- Modern frontend practices
+- Clean component-based architecture
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠 Tech Stack
 
-## Deploy on Vercel
+- **Next.js**
+- **Tailwind CSS**
+- Responsive Design
+- Component-based structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎯 Features
+
+- Pixel-inspired layout replication  
+- Fully responsive design  
+- Clean and reusable components  
+- Fast performance with Next.js  
+
+---
+
+## 🤖 AI Usage
+
+AI tools were used for:
+- Speeding up layout structuring
+- Code suggestions
+- Debugging assistance
+
+All components were manually refined and structured to ensure clean and readable code.
+
+---
+
+## 📱 Responsiveness
+
+The homepage is optimized for:
+- Mobile devices
+- Tablets
+- Desktop screens
+
+---
+
+## 🚀 Deployment
+
+The project is deployed using **Vercel** for fast global delivery.
+
+---
+
+## 📌 Notes
+
+This is a **assignment/grow-my-therapy** created for evaluation purposes.  
+No commercial use intended.
+
+---
+
+## 👨‍💻 Author
+
+Created by **Shravit**  
+Frontend Developer | Next.js Learner
