@@ -3,7 +3,7 @@
 This project is a **homepage clone and redesign** based on the Lilac Squarespace template.
 
 ## 🔗 Live Demo
-👉 [Live Website](assign-grow-my-therapy.vercel.app)
+👉 [Live Website](https://assign-grow-my-therapy.vercel.app)
 
 ## 📂 GitHub Repository
 👉 [GitHub Repo](https://github.com/shravit12/Assign_Grow-my-therapy)
